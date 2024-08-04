@@ -89,6 +89,27 @@ relationship Binary {
 }
 ```
 
+### Type
+ER2CDS supports all types of CDS relationships.
+
+```java
+// Join relationship
+relationship Join {
+}
+
+// Association relationship
+association relationship Association {
+}
+
+// Association-to-Parent relationship
+association-to-parent relationship Association-to-Parent {
+}
+
+// Composition relationship
+composition relationship Composition {
+}
+```
+
 ### Cardinality
 Cardinality corresponds to the *maximum* constraint in the number of allowed entity instances. The value for cardinality can be either `1` (one) or `0..N` (many).
 
@@ -110,7 +131,7 @@ relationship Rel3 {
 ```
 
 ### Join Order
-The `join order` determines the order of joins in the resulting CDS view entity.
+The `join order` determines the order of joins in the resulting CDS view entity. For explanation please refer to the [official documentation](https://help.sap.com/doc/abapdocu_cp_index_htm/CLOUD/en-US/index.htm?file=abencds.htm).
 
 ```java
 // Join gets executed first
@@ -130,6 +151,7 @@ relationship Rel2 {
 The join clauses are interpreted as the `ON` clause within a join.
 
 ```java
+// Join with defined on-clause
 relationship Rel1 {
     E1[1] -> E2[1]
     join order 1
