@@ -1,0 +1,1 @@
+ER2CDS allows to import existing CDS view entities of an connected SAP S/4HANA system.
