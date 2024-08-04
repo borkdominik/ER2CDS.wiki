@@ -3,8 +3,8 @@ ER2CDS allows to integrate the existing data model of SAP S/4HANA systems.
 ## Usage
 First create the ER2CDS OData service within your system.
 
-1. Create the [CDS view entities](../odata-service/)
-2. Create the [Service Definition](../odata-service/ZER2CDS.sdef)
+1. Create the [CDS view entities](../tree/main/odata-service/)
+2. Create the [Service Definition](../tree/main/odata-service/ZER2CDS.sdef)
 3. Create a Service Binding (ZER2CDS) for the Service Definition
 4. Publish the service under `/sap/opu/odata/sap/ZER2CDS`
 
