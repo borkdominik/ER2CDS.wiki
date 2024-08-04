@@ -77,3 +77,63 @@ attr : CHAR as Attribute
 | `INT8`      | 8-Byte Integer                                 |
 | `PREC`      | Two-byte integer                               |
 | `SSTR`      | Character String                               |
+
+## Relationship
+
+### Degree
+We require all relationships to be binary.
+
+```java
+relationship Binary {
+    E1 -> E2
+}
+```
+
+### Cardinality
+Cardinality corresponds to the *maximum* constraint in the number of allowed entity instances. The value for cardinality can be either `1` (one) or `0..N` (many).
+
+```java
+// 1-1 (One-To-One)
+relationship Rel1 {
+    E1[1] -> E2[1]
+}
+
+// 1-N (One-To-Many)
+relationship Rel2 {
+    E1[1] -> E2[0..N]
+}
+
+// N-N (Many-To-Many)
+relationship Rel3 {
+    E1[0..N] -> E2[0..N]
+}
+```
+
+### Join Order
+The `join order` determines the order of joins in the resulting CDS view entity.
+
+```java
+// Join gets executed first
+relationship Rel1 {
+    E1[1] -> E2[1]
+    join order 1
+}
+
+// Join gets executed second
+relationship Rel2 {
+    E1[1] -> E2[0..N]
+    join order 2
+}
+```
+
+### Join Clauses
+The join clauses are interpreted as the `ON` clause within a join.
+
+```java
+relationship Rel1 {
+    E1[1] -> E2[1]
+    join order 1
+    attr11 = attr21
+    attr12 = attr22
+}
+```
