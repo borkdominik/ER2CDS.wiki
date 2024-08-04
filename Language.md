@@ -90,7 +90,7 @@ relationship Binary {
 ```
 
 ### Type
-ER2CDS supports all types of CDS relationships.
+ER2CDS supports all types of CDS relationships. For explanation please refer to the [official documentation](https://help.sap.com/doc/abapdocu_cp_index_htm/CLOUD/en-US/index.htm?file=abencds.htm).
 
 ```java
 // Join relationship
@@ -131,7 +131,7 @@ relationship Rel3 {
 ```
 
 ### Join Order
-The `join order` determines the order of joins in the resulting CDS view entity. For explanation please refer to the [official documentation](https://help.sap.com/doc/abapdocu_cp_index_htm/CLOUD/en-US/index.htm?file=abencds.htm).
+The `join order` determines the order of joins in the resulting CDS view entity.
 
 ```java
 // Join gets executed first
