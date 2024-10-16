@@ -9,7 +9,7 @@ Before installing ER2CDS, make sure the following installation requirements are 
 - [VS Code](https://code.visualstudio.com/) v1.86.0 or above
 
 ## Install in VS Code
-The easiest way to install the extension is by going to the Extensions View (Ctrl/⌘+Shift+ X) in VS Code and searching for 'bigER2CDS'. Click on the Install button and once the installation is finished, the extension is ready for use.
+The easiest way to install the extension is by going to the Extensions View (Ctrl/⌘+Shift+ X) in VS Code and searching for `bigER2CDS`. Click on the Install button and once the installation is finished, the extension is ready for use.
 
 ## Install from VSIX file
 ER2CDS can be installed by using a .vsix file, which is available for every release of ER2CDS on GitHub.
